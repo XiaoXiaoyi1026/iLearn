@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.ilearn</groupId>
+        <artifactId>iLearn-parent</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+        <relativePath>../iLearn-parent</relativePath>
+    </parent>
+
+    <artifactId>iLearn-order</artifactId>
+    <name>订单服务</name>
+    <description>订单服务, 负责商品、订单与支付记录的管理</description>
+
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>iLearn-order-api</module>
+        <module>iLearn-order-model</module>
+        <module>iLearn-order-service</module>
+    </modules>
+
+</project>
